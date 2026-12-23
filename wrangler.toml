@@ -1,0 +1,11 @@
+name = "bola-rooms-do"
+main = "worker.js"
+compatibility_date = "2025-01-01"
+
+[[durable_objects.bindings]]
+name = "ONLINE_ROOMS"
+class_name = "BolaRoomDO"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["BolaRoomDO"]
